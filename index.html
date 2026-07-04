@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple User Input</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 40px;
+      background: #f4f4f4;
+    }
+    .box {
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      max-width: 300px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    }
+    input, button {
+      padding: 8px;
+      margin-top: 10px;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    #output {
+      margin-top: 12px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <div class="box">
+    <h2>Simple User Input</h2>
+    <input type="text" id="nameInput" placeholder="Enter your name" />
+    <button onclick="showName()">Submit</button>
+    <div id="output">Hello!</div>
+  </div>
+
+  <script>
+    function showName() {
+      const name = document.getElementById('nameInput').value;
+      document.getElementById('output').textContent = 'Hello, ' + (name || 'friend') + '!';
+    }
+  </script>
+</body>
+</html>
